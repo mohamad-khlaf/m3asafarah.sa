@@ -20,7 +20,7 @@
 <link rel="shortcut icon" href="assets/images/favicon.ico">
 
 <!-- App css -->
-<link href="assets/css/style-rtl.min.css" rel="stylesheet" type="text/css">
+<link href="assets/css/style-rtl.css" rel="stylesheet" type="text/css">
 <link href="assets/css/icons.min.css" rel="stylesheet" type="text/css">
 <script src="assets/js/config.js"></script>
 

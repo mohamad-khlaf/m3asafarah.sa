@@ -2,9 +2,9 @@
 
 include 'templates/header.php';
 
-if (! app('current_user')->is_admin) {
-    redirect("index.php");
-}
+// if (! app('current_user')->is_admin) {
+//     redirect("index.php");
+// }
 
 // Default roles have ids 1, 2 and 3, so we will exclude them
 // from results we want to get from this query, since we want

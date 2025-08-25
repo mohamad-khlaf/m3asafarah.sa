@@ -19,7 +19,7 @@
 	);
 
 	// print_r($students);
-	$comments = app('comment')->getComments();
+	// $comments = app('comment')->getComments();
 	?>
 
 <!-- Start Page    -->
@@ -55,21 +55,7 @@
                     <div class="container-fluid">
                         
 		    <?php include('./partials/breadcrumb.php') ?>
-		        <!-- start: Comments List -->
-			<div id="comment-list">
-			<?php foreach ($comments as $comment) : ?>
-				<figure class="mb-4 border-start ps-3">
-				<blockquote class="blockquote pt-2 pb-2">
-					<p><?= e($comment['comment']) ?></p>
-				</blockquote>
-				<figcaption class="blockquote-footer">
-					<strong><?= e($comment['posted_by_name'])  ?></strong>
-					<em><?= trans('at') . " " . $comment['post_time'] ?></em>
-				</figcaption>
-				</figure>
-			<?php endforeach; ?>
-			</div>
-			<!-- end: Comments List -->
+
 
 			
                         <div class="row">

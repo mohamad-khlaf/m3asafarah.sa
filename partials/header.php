@@ -7,14 +7,14 @@
             <div class="logo-box">
                 <!-- Brand Logo Light -->
                 <a href="index.html" class="logo-light">
-                    <img src="assets/images/logo-light.png" alt="logo" class="logo-lg" height="22">
-                    <img src="assets/images/logo-sm.png" alt="small logo" class="logo-sm" height="22">
+                    <img src="assets/images/logo-m3.webp" alt="logo" class="logo-lg" height="46">
+                    <img src="assets/images/logo-m3.webp" alt="small logo" class="logo-sm" height="46">
                 </a>
 
                 <!-- Brand Logo Dark -->
                 <a href="index.html" class="logo-dark">
-                    <img src="assets/images/logo-dark.png" alt="dark logo" class="logo-lg" height="22">
-                    <img src="assets/images/logo-sm.png" alt="small logo" class="logo-sm" height="22">
+                    <img src="assets/images/logo-m3.webp" alt="dark logo" class="logo-lg" height="46">
+                    <img src="assets/images/logo-m3.webp" alt="small logo" class="logo-sm" height="46">
                 </a>
             </div>
 
